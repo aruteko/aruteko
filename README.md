@@ -3,14 +3,14 @@
   <img src="https://komarev.com/ghpvc/?username=aruteko&style=flat-square&color=blue" />
 </p>
 
-## 🛠 Skills
+## Skills
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=c,cpp,py,ruby,php,mysql,arduino,raspberrypi,linux,ubuntu,bash,opencv,latex,git,github,vscode&perline=8" />
   </a>
 </p>
 
-## 📊 GitHub Stats
+## GitHub Stats
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
     <img height="180" src="https://github-readme-stats.vercel.app/api?username=aruteko&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
